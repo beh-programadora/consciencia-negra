@@ -1,116 +1,72 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="light">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
   <title>Consciência Negra — Desafios e Ações</title>
-  <meta name="description" content="Panorama sobre racismo estrutural, políticas públicas, educação e ações comunitárias no combate à desigualdade racial.">
-  <link rel="stylesheet" href="css/styles.css">
+  <meta name="description" content="Panorama sobre racismo estrutural, inclusão, políticas públicas e caminhos de transformação social.">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
 
 <body>
-  <a class="skip-link" href="#main">Pular para o conteúdo</a>
-
-  <header class="site-header">
-    <div class="container row">
-      <div class="brand">
-        <img src="images/afro1.svg" alt="Ilustração abstrata representando cultura afro" />
-        <div>
-          <div class="site-title">Consciência Negra</div>
-          <div class="meta">Ações</div>
-        </div>
-      </div>
-
-      <nav class="main-nav" role="navigation" aria-label="Menu principal">
-        <ul>
-          <li><a href="index.html">História</a></li>
-          <li><a href="personalidades.html">Personalidades</a></li>
-          <li><a href="acoes.html">Desafios & Ações</a></li>
-          <li>
-  <button id="theme-toggle" aria-pressed="false" title="Alterar tema">
-    <span class="icon theme-icon"></span>
-  </button>
-</li>
-
-        </ul>
-      </nav>
+<header class="site-header">
+  <div class="container header-content">
+    <div class="brand">
+      <img src="images/logo-afro.svg" alt="Símbolo afro-brasileiro">
+      <span class="brand-title">Consciência Negra</span>
     </div>
-  </header>
 
-  <main id="main" class="container" role="main">
-    <h1>Desafios e Ações</h1>
-    <p class="meta">Entenda os impactos do racismo estrutural e como movimentos, políticas públicas e cidadãos podem atuar para uma sociedade mais justa.</p>
-
-    <!-- RACISMO ESTRUTURAL -->
-    <section class="card" aria-labelledby="desafios" style="margin-top:18px">
-      <h2 id="desafios">Racismo Estrutural</h2>
-      <p>
-        O racismo estrutural se manifesta de forma profunda e silenciosa nas instituições. 
-        Ele influencia oportunidades e acessos, produzindo desigualdades históricas nas áreas de:
-      </p>
-
-      <ul style="margin-top:10px; line-height:1.6">
-        <li><strong>Educação:</strong> acesso desigual, evasão escolar e pouca representatividade.</li>
-        <li><strong>Mercado de trabalho:</strong> salários menores, menos oportunidades e barreiras sociais.</li>
-        <li><strong>Moradia:</strong> periferização e falta de acesso a espaços urbanos valorizados.</li>
-        <li><strong>Segurança:</strong> violência policial desproporcional e criminalização.</li>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">História</a></li>
+        <li><a href="personalidades.html">Personalidades</a></li>
+        <li><a class="active" href="acoes.html">Desafios & Ações</a></li>
       </ul>
+    </nav>
 
-      <img 
-        src="https://images01.brasildefato.com.br/d251ac394407c749b6d3216c8389db60.jpeg"
-        alt="Marcha contra o racismo nas ruas do Brasil"
-        loading="lazy"
-        style="border-radius:12px; margin-top:16px; width:100%;"
-      />
-    </section>
+    <button id="theme-toggle" aria-pressed="false" aria-label="Alternar tema">
+      <span class="icon"></span>
+    </button>
+  </div>
+</header>
 
-    <!-- AÇÕES E ORGANIZAÇÕES -->
-    <section class="card" aria-labelledby="acoes" style="margin-top:18px">
-      <h2 id="acoes">Ações e Organizações</h2>
-      <p>
-        Diversas iniciativas no Brasil trabalham para combater desigualdades raciais através de 
-        educação, cultura, saúde, políticas públicas e mobilização. Entre elas:
-      </p>
+<main class="container section">
+  <h1>Desafios e Construção de Futuro</h1>
+  <p class="section-lead">Entender o passado é essencial — transformar o presente é urgente.</p>
 
-      <ul style="margin-top:10px; line-height:1.6">
-        <li><strong>Educafro:</strong> promove acesso à educação para jovens negros e periféricos.</li>
-        <li><strong>Instituto Marielle Franco:</strong> atua pelo fortalecimento da luta de mulheres negras.</li>
-        <li><strong>Geledés – Instituto da Mulher Negra:</strong> trabalha com direitos humanos, saúde e educação.</li>
-        <li><strong>Uneafro Brasil:</strong> rede de cursinhos populares e ativismo social.</li>
-      </ul>
+  <section class="info-card">
+    <h2>Racismo estrutural</h2>
+    <p>Presente nas relações sociais, no mercado de trabalho, na educação, no acesso a oportunidades e na representação midiática. Combatê-lo exige consciência e ação contínua.</p>
+  </section>
 
-      <img 
-        src="https://rioonwatch.org.br/wp-content/uploads/2021/02/EducafroTech.jpg"
-        alt="Foto de atividade do Educafro promovendo educação para jovens negros"
-        loading="lazy"
-        style="border-radius:12px; margin-top:16px; width:100%;"
-      />
-    </section>
+  <section class="info-card">
+    <h2>Políticas e iniciativas</h2>
+    <ul class="bullet-list">
+      <li>Leis de igualdade racial e proteção de direitos</li>
+      <li>Cotas no ensino e serviço público</li>
+      <li>Programas culturais de preservação da ancestralidade</li>
+      <li>Movimentos sociais e coletivos comunitários</li>
+      <li>Projetos educacionais transformadores</li>
+    </ul>
+  </section>
 
-    <!-- CHAMADA À AÇÃO -->
-    <section class="card" style="margin-top:18px">
-      <h2>Como você pode agir</h2>
-      <p>
-        Transformações começam com pequenas atitudes individuais e coletivas. Algumas formas de contribuir:
-      </p>
+  <section class="callout-card">
+    <h2>Como agir agora</h2>
+    <p>O combate ao racismo começa nas escolhas cotidianas — informação, diálogo, empatia e engajamento.</p>
+    <a href="personalidades.html" class="cta">Conhecer vozes inspiradoras</a>
+  </section>
 
-      <ul style="margin-top:10px; line-height:1.6">
-        <li>Apoie projetos e iniciativas negras da sua cidade.</li>
-        <li>Leia, estude e compartilhe conteúdos confiáveis.</li>
-        <li>Questione práticas racistas no seu ambiente.</li>
-        <li>Compre de empreendedores e artistas negros.</li>
-        <li>Incentive representatividade em escolas e espaços culturais.</li>
-      </ul>
+</main>
 
-      <a class="cta" href="index.html" style="margin-top:16px">Voltar à História</a>
-    </section>
+<footer class="site-footer">
+  <div class="container">
+    <p>Mudar o futuro começa com reconhecer o presente.</p>
+  </div>
+</footer>
 
-  </main>
-
-  <footer class="site-footer container">
-    <div>Conteúdos elaborados para fins educativos — Consciência Negra.</div>
-  </footer>
-
-  <script src="js/script.js"></script>
+<script src="js/theme.js"></script>
 </body>
 </html>
