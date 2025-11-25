@@ -1,190 +1,81 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="light">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Consciência Negra — História e Contexto</title>
-  <meta name="description" content="Site educativo sobre a Consciência Negra no Brasil: história, personalidades e ações.">
-  <link rel="stylesheet" href="css/styles.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Consciência Negra — História e Cultura</title>
+  <meta name="description" content="Site informativo com história, personalidades e ações sobre a Consciência Negra no Brasil.">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Fontes profissionais -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
+
 <body>
-  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+  <a class="skip-link" href="#main">Pular para conteúdo</a>
+
+  <!-- HEADER -->
   <header class="site-header" role="banner">
-    <div class="container row" aria-label="Cabeçalho do site">
-      <div class="brand" aria-hidden="false">
-        <img src="images/afro1.svg" alt="Ilustração abstrata representando cultura afro" />
-        <div>
-          <div class="site-title">Consciência Negra</div>
-          <div class="meta">História • Pessoas • Ações</div>
-        </div>
+    <div class="container header-content">
+
+      <div class="brand">
+        <img src="images/logo-afro.svg" alt="Símbolo estilizado afro-brasileiro">
+        <span class="brand-title">Consciência Negra</span>
       </div>
-      <nav class="main-nav" role="navigation" aria-label="Menu principal">
+
+      <nav class="main-nav" aria-label="Menu principal">
         <ul>
-          <li><a href="index.html">História</a></li>
+          <li><a class="active" href="index.html">História</a></li>
           <li><a href="personalidades.html">Personalidades</a></li>
           <li><a href="acoes.html">Desafios & Ações</a></li>
-          <li>
-  <button id="theme-toggle" aria-pressed="false" title="Alterar tema">
-    <span class="icon theme-icon"></span>
-  </button>
-</li>
-
         </ul>
       </nav>
+
+      <button id="theme-toggle" aria-pressed="false" aria-label="Alternar tema">
+        <span class="icon"></span>
+      </button>
+
     </div>
   </header>
 
-  <main id="main" class="container" role="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <h1 id="hero-title">História e contexto da Consciência Negra no Brasil</h1>
-<p>
-A história da Consciência Negra no Brasil é marcada por séculos de resistência,
-produção cultural, luta por direitos e afirmação de identidades. Desde o período
-colonial, pessoas negras escravizadas protagonizaram fugas, criaram quilombos,
-construíram redes de apoio e preservaram culturas africanas que se tornaram
-fundamentais para a formação do país.
-</p>
+  <!-- MAIN -->
+  <main id="main" role="main" class="container">
 
-<p>
-A data de 20 de novembro, escolhida em memória de <strong>Zumbi dos Palmares</strong>,
-simboliza não apenas a luta contra a escravidão, mas também a busca contínua por
-justiça e igualdade. O movimento negro consolidou essa data como um marco
-nacional de reflexão, combate ao racismo e valorização da contribuição histórica,
-cultural e intelectual da população negra.
-</p>
+    <section class="hero">
+      <div class="hero-text">
+        <h1>A história que moldou o Brasil</h1>
+        <p>A Consciência Negra é um convite para reconhecer, celebrar e valorizar a ancestralidade,
+        resistência e protagonismo do povo negro ao longo dos séculos.</p>
+        <a href="personalidades.html" class="cta">Conhecer personalidades</a>
+      </div>
 
-<p>
-Com o passar das décadas, diversas conquistas transformaram o cenário social,
-incluindo a <strong>Lei 10.639/2003</strong>, que tornou obrigatório o ensino da História da
-África e da cultura afro-brasileira nas escolas. Essa legislação representa um passo
-importante para reparar séculos de apagamento e ampliar a compreensão sobre a
-verdadeira formação do Brasil.
-</p>
-
-<p>
-Celebrar a Consciência Negra significa reconhecer que a história do país foi — e
-continua sendo — construída por mãos negras, por vozes que resistem, criam,
-reivindicam direitos e reimaginam o futuro. É um convite à reflexão, ao respeito e à
-transformação social.
-</p>
-
-<a class="cta" href="personalidades.html">Ver personalidades</a>
-
-      <aside class="card" aria-labelledby="aside-title">
-  <h3 id="aside-title">Navegue rápido</h3>
-
-  <div class="kv">
-    <span class="meta">Datas importantes</span>
-
-    <div class="badge">20 de novembro — Dia da Consciência Negra</div>
-    <div class="badge">13 de maio — Abolição da Escravatura (Lei Áurea)</div>
-    <div class="badge">25 de julho — Dia da Mulher Negra Latina e Caribenha</div>
-    <div class="badge">21 de março — Dia Internacional Contra a Discriminação Racial</div>
-    <div class="badge">08 de janeiro — Dia Nacional da Fotografia e do Fotógrafo Negro</div>
-    <div class="badge">04 de abril — Dia Nacional do Samba</div>
-
-  </div>
-
-  <img 
-    src="https://static.todamateria.com.br/upload/zu/mb/zumbi-dos-palmares-og.jpg" 
-    alt="Representação estilizada de Zumbi dos Palmares" 
-    class="illustration" 
-  />
-</aside>
-
-
-    <section aria-labelledby="historia" class="card" style="margin-top:18px">
-  <h2 id="historia">Linha do tempo ampliada</h2>
-
-  <ul class="timeline">
-    <li>
-      <strong>Séculos XVI–XVIII:</strong> Início da escravização de povos africanos no Brasil.
-      Milhões de homens, mulheres e crianças foram trazidos à força, mas jamais deixaram
-      de resistir cultural, espiritual e politicamente.
-    </li>
-
-    <li>
-      <strong>Séculos XVII–XVIII:</strong> Formação e fortalecimento dos Quilombos, como Palmares,
-      que se tornaram símbolos históricos de liberdade, autonomia e resistência coletiva.
-    </li>
-
-    <li>
-      <strong>1835:</strong> Revolta dos Malês, uma das maiores rebeliões urbanas negras da América,
-      organizada por africanos muçulmanos que lutavam por justiça e liberdade.
-    </li>
-
-    <li>
-      <strong>1888:</strong> Abolição formal da escravatura com a Lei Áurea. Apesar disso,
-      a população negra foi deixada à margem da sociedade, sem acesso a terras, educação,
-      trabalho digno ou políticas de integração.
-    </li>
-
-    <li>
-      <strong>1931:</strong> Fundação da Frente Negra Brasileira, primeiro grande movimento político
-      organizado por pessoas negras no Brasil, precursor do ativismo moderno.
-    </li>
-
-    <li>
-      <strong>Anos 1970:</strong> Crescimento de movimentos culturais e políticos de afirmação negra,
-      como blocos afro, grupos de estudos e organizações comunitárias.
-    </li>
-
-    <li>
-      <strong>1978:</strong> Criação do Movimento Negro Unificado (MNU), marco na luta organizada
-      contra o racismo estrutural e por políticas de igualdade racial no país.
-    </li>
-
-    <li>
-      <strong>1988:</strong> Constituição Federal reconhece o racismo como crime inafiançável
-      e imprescritível. Quilombos passam a ter direito ao território.
-    </li>
-
-    <li>
-      <strong>2000:</strong> O dia 20 de novembro é reconhecido nacionalmente como data de luta,
-      memória e resistência — homenageando Zumbi dos Palmares.
-    </li>
-
-    <li>
-      <strong>2003:</strong> Aprovação da Lei 10.639/2003, que torna obrigatório o ensino de História
-      da África e Cultura Afro-Brasileira em todas as escolas do país.
-    </li>
-
-    <li>
-      <strong>2010–2014:</strong> Ampliação das políticas de ações afirmativas,
-      como cotas raciais em universidades e concursos públicos, reconhecendo desigualdades históricas.
-    </li>
-
-    <li>
-      <strong>Atualidade:</strong> A luta por equidade racial continua, com avanços na educação,
-      na representatividade, na preservação da memória e na promoção de direitos.
-      A Consciência Negra se firma como compromisso diário de justiça, respeito e transformação.
-    </li>
-  </ul>
-
-</section>
-
-
-    <section class="grid" aria-label="Blocos informativos">
-      <article class="card" tabindex="0">
-        <h3>Memória</h3>
-        <p class="meta">Preservar memórias de luta e resistência.</p>
-      </article>
-      <article class="card" tabindex="0">
-        <h3>Educação</h3>
-        <p class="meta">Ensino sobre história afro-brasileira nas escolas.</p>
-      </article>
-      <article class="card" tabindex="0">
-        <h3>Leis</h3>
-        <p class="meta">Conheça a Lei 10.639/2003 e outras políticas públicas.</p>
-      </article>
+      <div class="hero-image">
+        <img src="images/hero.svg" alt="Ilustração representando cultura afro-brasileira">
+      </div>
     </section>
 
+    <section class="timeline-section">
+      <h2>Linha do tempo histórica</h2>
+
+      <ul class="timeline">
+        <li><strong>Século XVI</strong> — Início da escravidão no Brasil e resistência nos primeiros quilombos.</li>
+        <li><strong>1695</strong> — Morte de Zumbi e símbolo máximo da luta pela liberdade.</li>
+        <li><strong>1888</strong> — Abolição sem inclusão social, econômica e educacional.</li>
+        <li><strong>1978</strong> — Movimento Negro Unificado ressignifica identidade e luta.</li>
+        <li><strong>2011</strong> — Lei que institui o Dia Nacional da Consciência Negra.</li>
+      </ul>
+    </section>
   </main>
 
-  <footer class="site-footer container" role="contentinfo" aria-label="Rodapé">
-    <small class="meta">Copyright © 2025 — Brenda Nicolle Carlos </small>
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>Projeto educacional — desenvolvido com propósito e respeito cultural.</p>
+    </div>
   </footer>
 
-  <script src="js/script.js"></script>
+  <script src="js/theme.js"></script>
 </body>
 </html>
